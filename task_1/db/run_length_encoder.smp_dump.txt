@@ -1,0 +1,12 @@
+
+State Machine - |RLE_encoder|next_state
+Name next_state.OUTPUT next_state.ENCODE next_state.LOAD_MEM 
+next_state.LOAD_MEM 0 0 0 
+next_state.ENCODE 0 1 1 
+next_state.OUTPUT 1 0 1 
+
+State Machine - |RLE_encoder|curr_state
+Name curr_state.OUTPUT curr_state.ENCODE curr_state.LOAD_MEM 
+curr_state.LOAD_MEM 0 0 0 
+curr_state.ENCODE 0 1 1 
+curr_state.OUTPUT 1 0 1 
