@@ -1,0 +1,18 @@
+Fitter Status : Successful - Mon Oct 27 20:22:31 2025
+Quartus Prime Version : 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+Revision Name : run_length_encoder_decoder
+Top-level Entity Name : Toplevel
+Family : MAX 10
+Device : 10M25SAE144C8G
+Timing Models : Final
+Total logic elements : 1,759 / 24,960 ( 7 % )
+    Total combinational functions : 1,220 / 24,960 ( 5 % )
+    Dedicated logic registers : 1,271 / 24,960 ( 5 % )
+Total registers : 1271
+Total pins : 4 / 101 ( 4 % )
+Total virtual pins : 0
+Total memory bits : 2,560 / 691,200 ( < 1 % )
+Embedded Multiplier 9-bit elements : 0 / 110 ( 0 % )
+Total PLLs : 0 / 1 ( 0 % )
+UFM blocks : 0 / 1 ( 0 % )
+ADC blocks : 0 / 1 ( 0 % )

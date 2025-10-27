@@ -1,0 +1,215 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_3/Simulation_Task/simulation/modelsim
+Erle
+Z1 w1761563787
+Z2 DPx4 ieee 11 numeric_std 0 22 :ASDNFgHXf_ih3J@9F3Ze1
+Z3 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z4 DPx4 ieee 14 std_logic_1164 0 22 eNV`TJ_GofJTzYa?f<@Oe1
+R0
+Z5 8C:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_3/Simulation_Task/RLE.vhd
+Z6 FC:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_3/Simulation_Task/RLE.vhd
+l0
+L5
+VdfakPE8;NKncXC`2dg5ZJ2
+!s100 8<3enV^Ujm?WXGKlO[49^1
+Z7 OV;C;10.5b;63
+31
+Z8 !s110 1761572851
+!i10b 1
+Z9 !s108 1761572851.000000
+Z10 !s90 -reportprogress|300|-93|-work|work|C:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_3/Simulation_Task/RLE.vhd|
+Z11 !s107 C:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_3/Simulation_Task/RLE.vhd|
+!i113 1
+Z12 o-93 -work work
+Z13 tExplicit 1 CvgOpt 0
+Artl
+Z14 DEx4 work 11 rle_decoder 0 22 Kge_l<H?kFi?N==]eAI2<3
+Z15 DEx4 work 11 rle_encoder 0 22 4WgoJjI7hh49K[Y?^JU@@1
+R2
+R3
+R4
+DEx4 work 3 rle 0 22 dfakPE8;NKncXC`2dg5ZJ2
+l26
+L16
+V^3l5@XVK<>KGick0U7V@G1
+!s100 4>RM@D;P_mFIcb3OHH[nE0
+R7
+31
+R8
+!i10b 1
+R9
+R10
+R11
+!i113 1
+R12
+R13
+Erle_decoder
+Z16 w1761561644
+R2
+R3
+R4
+R0
+Z17 8C:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_3/Simulation_Task/RLE_decoder.vhd
+Z18 FC:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_3/Simulation_Task/RLE_decoder.vhd
+l0
+L5
+VKge_l<H?kFi?N==]eAI2<3
+!s100 mRgS=W9QJ@eLWdnb=J_eC2
+R7
+31
+R8
+!i10b 1
+R9
+Z19 !s90 -reportprogress|300|-93|-work|work|C:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_3/Simulation_Task/RLE_decoder.vhd|
+Z20 !s107 C:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_3/Simulation_Task/RLE_decoder.vhd|
+!i113 1
+R12
+R13
+Artl
+R2
+R3
+R4
+R14
+l56
+L18
+V6Un5`anSBEU@o=k83h89]1
+!s100 ^I0nSX6d5=VLZdA7;LO_V1
+R7
+31
+R8
+!i10b 1
+R9
+R19
+R20
+!i113 1
+R12
+R13
+Erle_encoder
+Z21 w1761502683
+R2
+R3
+R4
+R0
+Z22 8C:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_3/Simulation_Task/RLE_encoder.vhdl
+Z23 FC:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_3/Simulation_Task/RLE_encoder.vhdl
+l0
+L5
+V4WgoJjI7hh49K[Y?^JU@@1
+!s100 DKahL^X[[CXg<K:?GocL13
+R7
+31
+R8
+!i10b 1
+R9
+Z24 !s90 -reportprogress|300|-93|-work|work|C:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_3/Simulation_Task/RLE_encoder.vhdl|
+Z25 !s107 C:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_3/Simulation_Task/RLE_encoder.vhdl|
+!i113 1
+R12
+R13
+Aarch
+R2
+R3
+R4
+R15
+l56
+L17
+Vf=?g9K?j6HO5?UNOVD1>n2
+!s100 5?H1MX2WgeO7nM795f3`J0
+R7
+31
+R8
+!i10b 1
+R9
+R24
+R25
+!i113 1
+R12
+R13
+Etestbench
+Z26 w1761572607
+R3
+R4
+R0
+Z27 8C:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_3/Simulation_Task/Testbench.vhdl
+Z28 FC:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_3/Simulation_Task/Testbench.vhdl
+l0
+L6
+V?S0DM54ObFa0dN[7cGE4J2
+!s100 <m>A1Y>JcFo^V]5l6?d8V1
+R7
+31
+R8
+!i10b 1
+R9
+Z29 !s90 -reportprogress|300|-93|-work|work|C:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_3/Simulation_Task/Testbench.vhdl|
+Z30 !s107 C:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_3/Simulation_Task/Testbench.vhdl|
+!i113 1
+R12
+R13
+Asim
+R3
+R4
+DEx4 work 9 testbench 0 22 ?S0DM54ObFa0dN[7cGE4J2
+l25
+L9
+VT_`Z<W<_<`:Q3LHim8dim2
+!s100 @Bc<Uo]]R_S6?8mU5PIci2
+R7
+31
+R8
+!i10b 1
+R9
+R29
+R30
+!i113 1
+R12
+R13
+Etoplevel
+Z31 w1761564692
+R2
+R3
+R4
+R0
+Z32 8C:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_3/Simulation_Task/Toplevel.vhdl
+Z33 FC:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_3/Simulation_Task/Toplevel.vhdl
+l0
+L5
+Vei];8D2T?dd_Uhz[T5Smz0
+!s100 g;Na?Y2KDe^gVIP;fJfFW3
+R7
+31
+R8
+!i10b 1
+R9
+Z34 !s90 -reportprogress|300|-93|-work|work|C:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_3/Simulation_Task/Toplevel.vhdl|
+Z35 !s107 C:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_3/Simulation_Task/Toplevel.vhdl|
+!i113 1
+R12
+R13
+Artl
+R2
+R3
+R4
+DEx4 work 8 toplevel 0 22 ei];8D2T?dd_Uhz[T5Smz0
+l76
+L14
+V=^Qo;Q>8OR_UiIK7Lomoj2
+!s100 Oee_czfjIJ4Xdb3IhU7a43
+R7
+31
+R8
+!i10b 1
+R9
+R34
+R35
+!i113 1
+R12
+R13

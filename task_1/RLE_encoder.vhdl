@@ -16,11 +16,11 @@ end entity;
 
 architecture arch of RLE_encoder is
 
---matrix storage
+--Matrix storage
 type mem_t is array (0 to 63) of std_logic_vector(7 downto 0);
 signal mem : mem_t;
 
---zigzag order of 8x8 matrix
+--Zigzag order of 8x8 matrix
 type zigzag_t is array (0 to 63) of integer range 0 to 63;
 constant zigzag_order : zigzag_t := 
 (
@@ -44,11 +44,11 @@ constant zigzag_order : zigzag_t :=
 type rle_t is array (0 to 63) of std_logic_vector(15 downto 0);
 signal rle_buffer : rle_t;
 
--- FSM
+--FSM definition
 type state_t is (LOAD_MEM, ENCODE, OUTPUT);
 signal curr_state, next_state: state_t := LOAD_MEM;
 
--- counters
+--Signals	
 signal m_index, z_index, r_index, b_index: integer range 0 to 63 := 0;
 signal done_buff: std_logic := '0';
 signal reduced_length_buff: unsigned(7 downto 0) := (others => '0');
@@ -57,11 +57,12 @@ begin
 done <= done_buff;
 reduced_length <= reduced_length_buff;
 
--- FSM sequential
+--FSM logic
 process(clk, reset)
 begin
 if reset = '1' then
 	curr_state <= LOAD_MEM;
+	next_state <= LOAD_MEM;
 	m_index <= 0;
 	z_index <= 0;
 	r_index <= 0;
@@ -72,11 +73,11 @@ elsif rising_edge(clk) then
 	curr_state <= next_state;
 
 	case next_state is
-		-- load inputs into mem
+		--Load data_in into mem array
 		when LOAD_MEM =>
 			if start = '1' then
 				mem(m_index) <= data_in;
-				if m_index = 63 then
+				if m_index = 63 then				
 					next_state <= ENCODE;
 					z_index <= 0;
 					r_index <= 0;
@@ -86,7 +87,7 @@ elsif rising_edge(clk) then
 				end if;
 			end if;
 
-		-- encode using RLE in zigzag order	
+		--Encode in the zigzag order
 		when ENCODE =>
 			if z_index = 0 then
 				rle_buffer(0) <= "00000001" & mem(zigzag_order(z_index)); 
@@ -110,7 +111,7 @@ elsif rising_edge(clk) then
 				next_state <= ENCODE;
 			end if;
 
-		-- output RLE buffer
+		--Output RLE buffer
 		when OUTPUT =>
 			done_buff <= '1';
 			data_out <= rle_buffer(b_index);
