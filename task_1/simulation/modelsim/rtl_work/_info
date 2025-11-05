@@ -22,9 +22,9 @@ V4WgoJjI7hh49K[Y?^JU@@1
 !s100 DKahL^X[[CXg<K:?GocL13
 Z7 OV;C;10.5b;63
 31
-Z8 !s110 1761577391
+Z8 !s110 1762375636
 !i10b 1
-Z9 !s108 1761577391.000000
+Z9 !s108 1762375636.000000
 Z10 !s90 -reportprogress|300|-93|-work|work|C:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_1/RLE_encoder.vhdl|
 Z11 !s107 C:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_1/RLE_encoder.vhdl|
 !i113 1
@@ -50,7 +50,7 @@ R11
 R12
 R13
 Etestbench
-Z14 w1761486477
+Z14 w1761816160
 R2
 R3
 R4
@@ -63,11 +63,11 @@ V2jBU_@FlWXdMU1Cfl30XP3
 !s100 LBzUjfjj_eDYLaRo:?DAa1
 R7
 31
-R8
+Z17 !s110 1762375637
 !i10b 1
-R9
-Z17 !s90 -reportprogress|300|-93|-work|work|C:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_1/Testbench.vhdl|
-Z18 !s107 C:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_1/Testbench.vhdl|
+Z18 !s108 1762375637.000000
+Z19 !s90 -reportprogress|300|-93|-work|work|C:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_1/Testbench.vhdl|
+Z20 !s107 C:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_1/Testbench.vhdl|
 !i113 1
 R12
 R13
@@ -82,11 +82,11 @@ VaCzhR8?kGT:AQ]>6ElZV51
 !s100 5S1VnTGd8SVRm:1cYFPgg1
 R7
 31
-R8
-!i10b 1
-R9
 R17
+!i10b 1
 R18
+R19
+R20
 !i113 1
 R12
 R13

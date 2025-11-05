@@ -12,7 +12,7 @@
 # 
 # vcom -93 -work work {C:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_1/RLE_encoder.vhdl}
 # Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
-# Start time: 20:33:11 on Oct 27,2025
+# Start time: 02:17:16 on Nov 06,2025
 # vcom -reportprogress 300 -93 -work work C:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_1/RLE_encoder.vhdl 
 # -- Loading package STANDARD
 # -- Loading package TEXTIO
@@ -20,12 +20,12 @@
 # -- Loading package NUMERIC_STD
 # -- Compiling entity RLE_encoder
 # -- Compiling architecture arch of RLE_encoder
-# End time: 20:33:11 on Oct 27,2025, Elapsed time: 0:00:00
+# End time: 02:17:16 on Nov 06,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # 
 # vcom -93 -work work {C:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_1/Testbench.vhdl}
 # Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
-# Start time: 20:33:11 on Oct 27,2025
+# Start time: 02:17:17 on Nov 06,2025
 # vcom -reportprogress 300 -93 -work work C:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_1/Testbench.vhdl 
 # -- Loading package STANDARD
 # -- Loading package TEXTIO
@@ -33,12 +33,12 @@
 # -- Loading package NUMERIC_STD
 # -- Compiling entity Testbench
 # -- Compiling architecture sim of Testbench
-# End time: 20:33:11 on Oct 27,2025, Elapsed time: 0:00:00
+# End time: 02:17:17 on Nov 06,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # 
 # vsim -t 1ps -L altera -L lpm -L sgate -L altera_mf -L altera_lnsim -L fiftyfivenm -L rtl_work -L work -voptargs="+acc"  Testbench
 # vsim -t 1ps -L altera -L lpm -L sgate -L altera_mf -L altera_lnsim -L fiftyfivenm -L rtl_work -L work -voptargs=""+acc"" Testbench 
-# Start time: 20:33:11 on Oct 27,2025
+# Start time: 02:17:20 on Nov 06,2025
 # Loading std.standard
 # Loading std.textio(body)
 # Loading ieee.std_logic_1164(body)
@@ -57,5 +57,5 @@
 # ** Failure: Simulation finished
 #    Time: 1445 ns  Iteration: 0  Process: /testbench/stimulus_process File: C:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_1/Testbench.vhdl
 # Break in Process stimulus_process at C:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_1/Testbench.vhdl line 183
-# End time: 20:33:53 on Oct 27,2025, Elapsed time: 0:00:42
+# End time: 02:20:03 on Nov 06,2025, Elapsed time: 0:02:43
 # Errors: 0, Warnings: 0

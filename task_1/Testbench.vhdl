@@ -144,7 +144,7 @@ begin
         for j in 0 to 3 loop zig_seq(idx) := x"41"; idx := idx+1; end loop; -- 4xA
         for j in 0 to 2 loop zig_seq(idx) := x"43"; idx := idx+1; end loop; -- 3xC
         for j in 0 to 5 loop zig_seq(idx) := x"42"; idx := idx+1; end loop; -- 6xB
-        for j in 0 to 4 loop zig_seq(idx) := x"44"; idx := idx+1; end loop; -- 5xD
+        for j in 0 to 4 loop zig_seq(idx) := x"44"; idx := idx+1; end loop; -- 5xD	
         for j in 0 to 1 loop zig_seq(idx) := x"41"; idx := idx+1; end loop; -- 2xA
         for j in 0 to 6 loop zig_seq(idx) := x"42"; idx := idx+1; end loop; -- 7xB
         for j in 0 to 7 loop zig_seq(idx) := x"43"; idx := idx+1; end loop; -- 8xC
