@@ -12,7 +12,7 @@
 # 
 # vcom -93 -work work {C:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_2/RLE_decoder.vhd}
 # Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
-# Start time: 02:37:20 on Nov 06,2025
+# Start time: 14:11:16 on Nov 06,2025
 # vcom -reportprogress 300 -93 -work work C:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_2/RLE_decoder.vhd 
 # -- Loading package STANDARD
 # -- Loading package TEXTIO
@@ -20,12 +20,12 @@
 # -- Loading package NUMERIC_STD
 # -- Compiling entity RLE_decoder
 # -- Compiling architecture rtl of RLE_decoder
-# End time: 02:37:20 on Nov 06,2025, Elapsed time: 0:00:00
+# End time: 14:11:17 on Nov 06,2025, Elapsed time: 0:00:01
 # Errors: 0, Warnings: 0
 # 
 # vcom -93 -work work {C:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_2/Testbench.vhdl}
 # Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
-# Start time: 02:37:20 on Nov 06,2025
+# Start time: 14:11:17 on Nov 06,2025
 # vcom -reportprogress 300 -93 -work work C:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_2/Testbench.vhdl 
 # -- Loading package STANDARD
 # -- Loading package TEXTIO
@@ -33,12 +33,12 @@
 # -- Loading package NUMERIC_STD
 # -- Compiling entity Testbench
 # -- Compiling architecture sim of Testbench
-# End time: 02:37:20 on Nov 06,2025, Elapsed time: 0:00:00
+# End time: 14:11:17 on Nov 06,2025, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # 
 # vsim -t 1ps -L altera -L lpm -L sgate -L altera_mf -L altera_lnsim -L fiftyfivenm -L rtl_work -L work -voptargs="+acc"  Testbench
 # vsim -t 1ps -L altera -L lpm -L sgate -L altera_mf -L altera_lnsim -L fiftyfivenm -L rtl_work -L work -voptargs=""+acc"" Testbench 
-# Start time: 02:37:20 on Nov 06,2025
+# Start time: 14:11:18 on Nov 06,2025
 # Loading std.standard
 # Loading std.textio(body)
 # Loading ieee.std_logic_1164(body)
@@ -57,5 +57,5 @@
 # ** Failure: Simulation finished
 #    Time: 1565 ns  Iteration: 0  Process: /testbench/stimulus_process File: C:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_2/Testbench.vhdl
 # Break in Process stimulus_process at C:/Users/shrid/OneDrive/Documents/Desktop/Academics/Digital_Lab/Project/task_2/Testbench.vhdl line 181
-# End time: 02:39:11 on Nov 06,2025, Elapsed time: 0:01:51
+# End time: 15:35:52 on Nov 06,2025, Elapsed time: 1:24:34
 # Errors: 0, Warnings: 0
